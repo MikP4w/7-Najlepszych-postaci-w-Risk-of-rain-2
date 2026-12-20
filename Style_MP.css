@@ -1,0 +1,135 @@
+body{
+    background-color: rgb(62, 1, 143);
+}
+table, tr, td{
+    border: 3px solid black;
+    border-collapse: collapse;
+    color: azure;
+    font: 125%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+li{
+    color: azure;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 110%;
+}
+form{
+    color: azure;
+    background-color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2px;
+}
+.Naglowek{
+    background-color: black;
+    color: azure;
+    font-size: 200%;
+    text-align: center;
+    height: 35px;
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#Logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 250%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: azure;
+}
+#LogoImg{
+    height: 300px;
+    width: 600px;
+}
+#menu{
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+    word-spacing: 125%;
+}
+.Nawig{
+    text-decoration: none;
+    color: azure;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 125%;
+    
+}
+#China{
+    height: 60px;
+    width: 60px;
+    animation: ChinaAnim 1s ease-in-out infinite alternate;
+
+    
+}
+#TOP7{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1%;
+}
+#Galeria{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1%;
+    border: solid 2px black;
+    width: 1300px;
+    
+}
+.GaleryObject{
+    width: 150px;
+    height: 150px;
+    border: solid 2px black;
+}
+.Object{
+    width: 200px;
+    height: 200px;
+    border: solid 2px black;
+}
+.DescIMG{
+    width: 350px;
+    height: 350px;
+    border: solid 2px black;
+    float: left;
+}
+.Desc{
+    color: azure;
+    background-color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 20px;
+    height: 315px;
+    
+}
+#Links{
+    color: azure;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 125%;
+}
+#LinkMenu{
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+}
+#Links:hover{
+    background-color: rgb(62, 1, 143);
+}
+.Nawig:hover{
+    background-color: rgb(62, 1, 143);
+}
+@media screen and (max-width: 1200px){
+    #LogoImg{
+        scale: 0.7;
+    }
+    #menu{
+        width: 100px;
+    }
+}
+@media screen and (max-width: 600px) {
+    #menu{
+        margin-left: 70%;
+    }
+}
+@keyframes ChinaAnim{
+    from{}
+    to{transform: scale(1.5);}
+}
